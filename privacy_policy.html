@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー</title>
+<style>
+body { font-family: sans-serif; line-height: 1.7; max-width: 720px; margin: 0 auto; padding: 16px; color: #222; background: #fff; }
+h1 { font-size: 1.5em; }
+h2 { font-size: 1.15em; margin-top: 1.5em; }
+</style>
+</head>
+<body>
+<h1>プライバシーポリシー</h1>
+<p>制定日: 2026年12月2日</p>
+
+<p>このポリシーは、「世界のふしぎ絵解き YouTube アップローダー」（以下「本アプリ」）が Google アカウントの情報をどう扱うかを説明します。本アプリは、作者本人が自分の YouTube チャンネルに動画を予約投稿するために使う個人用ツールです。</p>
+
+<h2>1. 取得する情報</h2>
+<p>本アプリは、Google の OAuth 2.0 認証を通じて、次の権限だけを使います。</p>
+<ul>
+<li><code>https://www.googleapis.com/auth/youtube.upload</code>: 動画を YouTube チャンネルにアップロードし、公開日時を予約する。</li>
+<li><code>https://www.googleapis.com/auth/youtube.readonly</code>: チャンネルにすでに予約されている動画の公開日時を読み、同じ日に重ならないようにする。</li>
+</ul>
+<p>本アプリは、Google アカウントのパスワードを取得しません。</p>
+
+<h2>2. 利用目的</h2>
+<p>取得した権限は、動画の予約投稿と、公開日時の重なりを避けることだけに使います。広告、分析、その他の目的には使いません。</p>
+
+<h2>3. 保存と送信</h2>
+<p>認証のトークンは、利用者の PC 内（<code>%USERPROFILE%\.zatsugaku-youtube\token.json</code>）にだけ保存します。トークンや動画の情報を、作者以外の第三者や外部サーバーに送信することはありません。</p>
+
+<h2>4. 第三者への提供</h2>
+<p>取得した情報を、第三者に売却、提供、共有することはありません。</p>
+
+<h2>5. Google API の利用について</h2>
+<p>本アプリによる Google API から受け取る情報の利用は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>（Limited Use 要件を含む）を遵守します。</p>
+
+<h2>6. 権限の取り消し・削除</h2>
+<p>いつでも <a href="https://myaccount.google.com/permissions">Google アカウントの設定</a>で本アプリへのアクセスを取り消せます。PC 内の <code>token.json</code> を削除すると、本アプリのトークンも消えます。</p>
+
+<h2>7. 問い合わせ</h2>
+<p>お問い合わせフォーム: <a href="https://docs.google.com/forms/d/e/1FAIpQLScH6fr2o3teHAUbCF8mNyMoHAkPh5TWqwz2v5dOgWvd66n8Iw/viewform?usp=dialog">https://docs.google.com/forms/d/e/1FAIpQLScH6fr2o3teHAUbCF8mNyMoHAkPh5TWqwz2v5dOgWvd66n8Iw/viewform?usp=dialog</a></p>
+
+<h2>8. 改定</h2>
+<p>このポリシーは必要に応じて改定します。改定した場合は、このページを更新します。</p>
+</body>
+</html>
